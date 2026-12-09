@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkanch=self.webpackChunkanch||[]).push([["9452"],{5146(e,t,n){n.r(t),n.d(t,{default:()=>u});var r=n(40159),s=n(93190),c=n(35528),h=n(17099);function u(){let e=(0,h.Ay)("/intro");return(0,r.jsxs)(r.Fragment,{children:[(0,r.jsx)(s.A,{children:(0,r.jsx)("meta",{httpEquiv:"refresh",content:`0; url=${e}`})}),(0,r.jsx)(c.rd,{to:e})]})}}}]);

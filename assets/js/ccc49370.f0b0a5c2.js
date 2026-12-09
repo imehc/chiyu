@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkanch=self.webpackChunkanch||[]).push([["3693"],{271(e,s,c){c.d(s,{A:()=>r});var n=c(40159),t=c(88840),i=c(15234),a=c(13526);function r({children:e,className:s}){let{metadata:c,isBlogPostPage:h}=(0,t.e7)();return(0,n.jsx)(i.A,{className:(0,a.A)(s,!h&&"listItem_C_ta"),children:!h&&c.description?(0,n.jsx)("p",{children:c.description}):e})}}}]);
