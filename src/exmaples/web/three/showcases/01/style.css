@@ -2,10 +2,6 @@ a {
 	text-decoration: none;
 }
 
-a:hover {
-	text-decoration: underline;
-}
-
 button {
 	cursor: pointer;
 	text-transform: uppercase;
@@ -31,6 +27,12 @@ button,
 input,
 select {
 	pointer-events: auto;
+}
+
+/* 放在 a, button, input, select 之后：a:hover 特异性更高，
+   倒序会被 biome 的 noDescendingSpecificity 判为可能不生效。 */
+a:hover {
+	text-decoration: underline;
 }
 
 .lil-gui {
