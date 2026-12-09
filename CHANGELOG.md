@@ -1,3 +1,10 @@
+## [1.3.1](https://github.com/imehc/chiyu/compare/v1.3.0...v1.3.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* **ci:** 修正 Cesium 回归测试缺少 asset 依赖 ([#227](https://github.com/imehc/chiyu/issues/227)) ([be032dd](https://github.com/imehc/chiyu/commit/be032dd5db976a68e68d3d3f59e412efe1cd7245))
+
 # [1.3.0](https://github.com/imehc/imehc.github.io/compare/v1.2.2...v1.3.0) (2026-11-18)
 
 
