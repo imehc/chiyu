@@ -73,7 +73,7 @@
 	"devDependencies": {
 		"@biomejs/biome": "^2.6.10",
 		"@commitlint/cli": "^21.2.4",
-		"@commitlint/config-conventional": "^21.2.4",
+		"@commitlint/config-conventional": "^21.3.0",
 		"@docusaurus/module-type-aliases": "3.10.2",
 		"@docusaurus/tsconfig": "3.10.2",
 		"@docusaurus/types": "3.10.2",
