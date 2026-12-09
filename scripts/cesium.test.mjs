@@ -314,8 +314,11 @@ async function exportedFunction(path, name, dependencies) {
 	const match = code.match(pattern);
 	assert.ok(match, name);
 	const js = stripTypeScriptTypes(match[0].replace(/^export /, ""));
-	return new Function(...Object.keys(dependencies), `${js}; return ${name};`)(
-		...Object.values(dependencies),
+	// 被抽出的函数体可能引用源码顶部的 import，如 asset()；
+	// 这里补上默认依赖，避免 new Function 里出现自由变量。
+	const deps = { asset: (path) => path, ...dependencies };
+	return new Function(...Object.keys(deps), `${js}; return ${name};`)(
+		...Object.values(deps),
 	);
 }
 test("late 3D Tiles are disposed before touching a destroyed viewer", async () => {
