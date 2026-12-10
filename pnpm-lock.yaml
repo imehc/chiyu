@@ -13,7 +13,7 @@ importers:
     dependencies:
       '@cesium-china/cesium-map':
         specifier: ^1.0.0
-        version: 1.0.0(cesium@1.147.0)
+        version: 1.0.0(cesium@1.148.1)
       '@codesandbox/sandpack-react':
         specifier: ^2.20.0
         version: 2.20.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -81,8 +81,8 @@ importers:
         specifier: ^25.0.0
         version: 25.0.0
       cesium:
-        specifier: ^1.147.0
-        version: 1.147.0
+        specifier: ^1.148.1
+        version: 1.148.1
       cesium-navigation-es6:
         specifier: ^3.0.9
         version: 3.0.9
@@ -990,23 +990,23 @@ packages:
     peerDependencies:
       cesium: ^1.118.2
 
-  '@cesium/core@0.1.1':
-    resolution: {integrity: sha512-2twC6bAYWdrJ4YVS2UPCpgkE7EZWHl+GVuh5n9IT6gVL9W9OYPas29Vh+wrUVI/9Hs8TeiNtis+Du2U9b+ce6A==}
+  '@cesium/core@0.1.3':
+    resolution: {integrity: sha512-CyOJgqArKz0dWgnzgWs61IZB1rwVVHo/ygSgFJl5JQrXP5axm4xeAsSCRVvDK0a7CCCUQc4T6mZPCqhsPBkOgA==}
     engines: {node: '>=22.17.0'}
 
-  '@cesium/engine@26.5.0':
-    resolution: {integrity: sha512-vpMuIOQ7QXNVrVTCCPWQ9y0zyfR+lhKLUOWt8XRCrDibtsASVpXGRFKQEdONf2D2EznIAQZ09sGOC8LwhvOeIQ==}
+  '@cesium/engine@26.7.0':
+    resolution: {integrity: sha512-oQqDKHdjcIJElVP53Caz6PSDIt4+Npj1BA/aKI2GDT9CUDy8a3V6xuLlkWKQe80gdp7TLAwcLaKjcYge+RR8rQ==}
     engines: {node: '>=22.17.0'}
 
-  '@cesium/gltf@0.1.1':
-    resolution: {integrity: sha512-tACM+dBXm+hXU4iyMynEK11ymce6GqUaB8TjF7jbtqBfxVYh45C2zBjNnv3ElpwhlwjLjwbc25zKZrO8oGYegw==}
+  '@cesium/gltf@0.2.1':
+    resolution: {integrity: sha512-canqJAP3gSfOFFNEp3jQ7cETeJmmJO5GTOOBuiShb+T0OfIDrwq8YlHpt8WQwVEjyCUTKju3QuJ4tMunbtvyOA==}
     engines: {node: '>=22.17.0'}
 
   '@cesium/wasm-splats@0.1.0-alpha.2':
     resolution: {integrity: sha512-t9pMkknv31hhIbLpMa8yPvmqfpvs5UkUjgqlQv9SeO8VerCXOYnyP8/486BDaFrztM0A7FMbRjsXtNeKvqQghA==}
 
-  '@cesium/widgets@16.3.1':
-    resolution: {integrity: sha512-eyAGPYYL4v/WeLasmphRwxFcCl/qeTcRhncbBlOzMTSTLjgjZSea0IcEDCKC2ip/mHPeGe887X84xi1SV8mcEQ==}
+  '@cesium/widgets@16.3.3':
+    resolution: {integrity: sha512-JU2dtuFbK/QASpz7S7+AEHefAJAS/ZdxFMI8Cd4Sy37+n/zi1O0mSraogEjZry0f3sE01GmnQvX9tNgVHgHXsg==}
     engines: {node: '>=22.17.0'}
 
   '@chevrotain/types@11.1.2':
@@ -4046,9 +4046,9 @@ packages:
   cesium-navigation-es6@3.0.9:
     resolution: {integrity: sha512-tRMABMc4Le6fMxPvlC+pw6UyP7pm7tG1QrwRepIGzoRQDqO9o6f0SOt1zdbghDn8blY2u8sNWInfs5RaQ/+VEA==}
 
-  cesium@1.147.0:
-    resolution: {integrity: sha512-gY5TF0rSyIMtnSIFHUuiHnrCuhdKaHUzLWFcjxytsdheKfKtYYOWicIWMypGjwYfnmJrgPgNF7HNjO9SK/JIkw==}
-    engines: {node: '>=22.17.0'}
+  cesium@1.148.1:
+    resolution: {integrity: sha512-Lvx3l9KRI6QiPf8E/lkL869a/JzfjOVNeTEtmaqPsOo2Z2jXKets8LrsASCP5D9NgiFa0MCKKOQYGSgbRzWN3g==}
+    engines: {node: '>=22.0.0'}
 
   chalk@4.1.2:
     resolution: {integrity: sha512-oKnbhFyRIXpUuez8iBMmyEa4nbj4IOQyuhc/wy9kY7/WVPcwIO9VA668Pu8RkO7+0G76SLROeyw9CpQ061i4mA==}
@@ -4936,6 +4936,9 @@ packages:
 
   draco3d@1.5.7:
     resolution: {integrity: sha512-m6WCKt/erDXcw+70IJXnG7M3awwQPAsZvJGX5zY7beBqpELw6RDGkYVU0W43AFxye4pDZ5i2Lbyc/NNGqwjUVQ==}
+
+  draco3d@1.5.9:
+    resolution: {integrity: sha512-MqC0eAfW5gPATGY3GABIyFWpHwdDGAyewTdek5R/e+mhI9ZDUMKb2mTDkTMUW0+Vm7an+ThEMUop3+svS72Uug==}
 
   dunder-proto@1.0.1:
     resolution: {integrity: sha512-KIN/nDJBQRcXw0MLVhZE9iQHmG68qAVIBg9CqmUYjmQIhgij9U5MFvrqkUL5FbtyyzZuOeOt0zdeRe4UY7ct+A==}
@@ -9492,20 +9495,20 @@ snapshots:
 
   '@braintree/sanitize-url@7.1.2': {}
 
-  '@cesium-china/cesium-map@1.0.0(cesium@1.147.0)':
+  '@cesium-china/cesium-map@1.0.0(cesium@1.148.1)':
     dependencies:
-      cesium: 1.147.0
+      cesium: 1.148.1
 
-  '@cesium/core@0.1.1':
+  '@cesium/core@0.1.3':
     dependencies:
       earcut: 3.0.2
       mersenne-twister: 1.1.0
       urijs: 1.19.11
 
-  '@cesium/engine@26.5.0':
+  '@cesium/engine@26.7.0':
     dependencies:
-      '@cesium/core': 0.1.1
-      '@cesium/gltf': 0.1.1
+      '@cesium/core': 0.1.3
+      '@cesium/gltf': 0.2.1
       '@cesium/wasm-splats': 0.1.0-alpha.2
       '@spz-loader/core': 0.3.0
       '@tweenjs/tween.js': 25.0.0
@@ -9513,7 +9516,7 @@ snapshots:
       autolinker: 4.1.5
       bitmap-sdf: 1.0.4
       dompurify: 3.4.17
-      draco3d: 1.5.7
+      draco3d: 1.5.9
       grapheme-splitter: 1.0.4
       jsep: 1.4.0
       kdbush: 4.1.0
@@ -9527,16 +9530,16 @@ snapshots:
       topojson-client: 3.1.0
       urijs: 1.19.11
 
-  '@cesium/gltf@0.1.1':
+  '@cesium/gltf@0.2.1':
     dependencies:
-      '@cesium/core': 0.1.1
+      '@cesium/core': 0.1.3
 
   '@cesium/wasm-splats@0.1.0-alpha.2': {}
 
-  '@cesium/widgets@16.3.1':
+  '@cesium/widgets@16.3.3':
     dependencies:
-      '@cesium/core': 0.1.1
-      '@cesium/engine': 26.5.0
+      '@cesium/core': 0.1.3
+      '@cesium/engine': 26.7.0
       nosleep.js: 0.12.0
 
   '@chevrotain/types@11.1.2': {}
@@ -13469,7 +13472,7 @@ snapshots:
 
   '@types/cesium-china__cesium-map@1.0.0':
     dependencies:
-      cesium: 1.147.0
+      cesium: 1.148.1
 
   '@types/connect-history-api-fallback@1.5.4':
     dependencies:
@@ -14089,7 +14092,7 @@ snapshots:
 
   autolinker@4.1.5:
     dependencies:
-      tslib: 2.8.1
+      tslib: 2.9.1
 
   autoprefixer@10.5.4(postcss@8.5.34):
     dependencies:
@@ -14317,14 +14320,14 @@ snapshots:
 
   cesium-navigation-es6@3.0.9:
     dependencies:
-      cesium: 1.147.0
+      cesium: 1.148.1
 
-  cesium@1.147.0:
+  cesium@1.148.1:
     dependencies:
-      '@cesium/core': 0.1.1
-      '@cesium/engine': 26.5.0
-      '@cesium/gltf': 0.1.1
-      '@cesium/widgets': 16.3.1
+      '@cesium/core': 0.1.3
+      '@cesium/engine': 26.7.0
+      '@cesium/gltf': 0.2.1
+      '@cesium/widgets': 16.3.3
       protobufjs: 8.8.1
 
   chalk@4.1.2:
@@ -15248,6 +15251,8 @@ snapshots:
   dotenv@18.0.10: {}
 
   draco3d@1.5.7: {}
+
+  draco3d@1.5.9: {}
 
   dunder-proto@1.0.1:
     dependencies:
