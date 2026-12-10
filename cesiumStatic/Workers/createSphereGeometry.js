@@ -1,1 +1,1 @@
-import{g as a,wa as r}from"./chunk-FZYUOFLY.js";var e=function(e,t){return a(t)&&(e=r.unpack(e,t)),r.createGeometry(e)};export{e as default};
+import{f as a,va as r}from"./chunk-XPNVKSB7.js";var e=function(e,t){return a(t)&&(e=r.unpack(e,t)),r.createGeometry(e)};export{e as default};

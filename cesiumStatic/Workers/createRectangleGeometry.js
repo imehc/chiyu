@@ -1,1 +1,1 @@
-import{g as e,ta as a,v as r,z as t}from"./chunk-FZYUOFLY.js";var l=function(l,n){return e(n)&&(l=a.unpack(l,n)),l._ellipsoid=r.clone(l._ellipsoid),l._rectangle=t.clone(l._rectangle),a.createGeometry(l)};export{l as default};
+import{f as e,sa as a,u as r,y as l}from"./chunk-XPNVKSB7.js";var n=function(n,o){return e(o)&&(n=a.unpack(n,o)),n._ellipsoid=r.clone(n._ellipsoid),n._rectangle=l.clone(n._rectangle),a.createGeometry(n)};export{n as default};
