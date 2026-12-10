@@ -217,8 +217,8 @@ importers:
         specifier: ^14.0.0
         version: 14.0.0(webpack@5.109.2(@swc/core@1.15.47)(@swc/html@1.15.47)(clean-css@5.3.3)(cssnano@6.1.2(postcss@8.5.34))(csso@5.0.5)(html-minifier-terser@7.2.0)(lightningcss@1.33.0)(postcss@8.5.34))
       cz-git:
-        specifier: ^1.14.0
-        version: 1.14.0
+        specifier: ^1.14.1
+        version: 1.14.1
       daisyui:
         specifier: ^5.8.3
         version: 5.8.3
@@ -4483,8 +4483,8 @@ packages:
     resolution: {integrity: sha512-62rNSrioXw93uliKFBwjukeQyeWwH2PqDrTac31r2P6464u3AUvTk0xS4LVvT251g7IgkFunrI48ZEZGjywSOg==}
     engines: {node: '>=0.10'}
 
-  cz-git@1.14.0:
-    resolution: {integrity: sha512-QjwlXZrGWsXQkyregBHhA2qNNGB2TCuf0ovkW1Q5OLgdJDs9Tq1yahfKpSMLyqOBjVRuv1iHBTDP83zJDBlJdg==}
+  cz-git@1.14.1:
+    resolution: {integrity: sha512-dc6Bg+CeulQoc9gKRl7KZoZ13ayUBvKkLaAyP5TuY7V/rKsZjz6l3KfpAoTr/drvVfKVLcH9asr/wDjGE1NMBg==}
     engines: {node: '>=v12.20.0'}
 
   d3-array@2.12.1:
@@ -14784,7 +14784,7 @@ snapshots:
 
   cytoscape@3.34.0: {}
 
-  cz-git@1.14.0: {}
+  cz-git@1.14.1: {}
 
   d3-array@2.12.1:
     dependencies:
