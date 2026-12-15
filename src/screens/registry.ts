@@ -1,6 +1,6 @@
 /**
  * 大屏注册表。
- * 集中登记四块大屏（复杂 / 重庆 / 广东 / 中国）的展示名、短名与组件，
+ * 集中登记各块大屏的展示名、短名与组件，
  * 供 App.tsx 生成切换下拉、URL 的 ?screen= 参数以及 Suspense 下的动态组件。
  * 新增一块大屏只需在 screenRegistry 里加一项，ScreenId 会自动扩展。
  */
@@ -13,7 +13,7 @@ export interface ScreenDefinition {
 	/** 悬浮球环绕选项用的短名称 */
 	short: string;
 	/**
-	 * 大屏组件。统一用 lazy 包裹：每块大屏各自带着 Three.js 场景与图表，
+	 * 大屏组件。统一用 lazy 包裹，各屏独立加载自己的场景引擎与资源，
 	 * 首屏只加载当前这一块，切换时再按需拉取对应 chunk。
 	 */
 	component: Component;
@@ -40,6 +40,11 @@ export const screenRegistry = {
 		label: "中国大屏",
 		short: "中国",
 		component: lazy(() => import("./china")),
+	},
+	road: {
+		label: "道路大屏",
+		short: "道路",
+		component: lazy(() => import("./road")),
 	},
 } satisfies Record<string, ScreenDefinition>;
 

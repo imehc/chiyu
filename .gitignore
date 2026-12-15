@@ -12,6 +12,7 @@ app.config.timestamp_*.js
 
 # dependencies
 /node_modules
+.pnpm-store/
 
 # IDEs and editors
 /.idea
@@ -26,3 +27,11 @@ gitignore
 # System Files
 .DS_Store
 Thumbs.db
+
+# 道路制作缓存和个人检查记录不提交，只保留发布资源。
+tools/road-assets/work/
+tools/road-assets/__pycache__/
+public/cesium/
+tools/road-assets/DEM-INSPECTION.md
+public/road/*/imagery/SOURCE.md
+public/road/*/terrain/SOURCE.md

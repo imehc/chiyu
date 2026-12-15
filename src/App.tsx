@@ -83,17 +83,17 @@ export default function App() {
 	/** 防止 setupPane 被并发调用（展开面板的 effect 可能连续触发） */
 	let paneLoading = false;
 
-	// 初始大屏优先取 URL 上的 screen 参数，非法值静默回落到 blue
+	// 直接打开预览或指定未知大屏时默认展示道路。
 	const requestedScreen = new URLSearchParams(window.location.search).get(
 		"screen",
 	);
 	const initialScreen: ScreenId =
 		requestedScreen && Object.hasOwn(screenRegistry, requestedScreen)
 			? (requestedScreen as ScreenId)
-			: "blue";
+			: "road";
 	const [currentScreen, setCurrentScreen] =
 		createSignal<ScreenId>(initialScreen);
-	// 默认大屏（blue）不需要切换面板，避免遮挡首屏；其它屏默认展开
+	// 保留复杂大屏原有的隐藏面板设置。
 	const [controlsVisible, setControlsVisible] = createSignal(
 		initialScreen !== "blue",
 	);
@@ -109,6 +109,14 @@ export default function App() {
 	const [collapsed, setCollapsed] = createSignal(false);
 	// 面板宽度由内容实测得出，初始值仅用于首帧渲染
 	const [panelWidth, setPanelWidth] = createSignal(PANEL_MIN_WIDTH);
+	// 道路窄屏底部需留出漫游控制、展开的画质面板及地图署名。
+	const fitPanel = (x: number, y: number) => {
+		if (currentScreen() === "road" && window.innerWidth <= 720) {
+			x = Math.min(x, window.innerWidth - panelWidth() - 8);
+			y = Math.min(y, window.innerHeight - 330);
+		}
+		return clampPosition(x, y);
+	};
 
 	// 拖拽会话状态：按下时的指针位置、面板原点、是否真正移动过、被捕获的指针 id
 	let dragState: {
@@ -182,7 +190,7 @@ export default function App() {
 		const dy = e.clientY - dragState.py;
 		if (!dragState.moved && Math.hypot(dx, dy) < 4) return;
 		dragState.moved = true;
-		setPosition(clampPosition(dragState.x + dx, dragState.y + dy));
+		setPosition(fitPanel(dragState.x + dx, dragState.y + dy));
 	};
 
 	/**
@@ -208,8 +216,7 @@ export default function App() {
 	};
 
 	// 视口缩小后原坐标可能越界，重新夹紧一次即可，无需写回 localStorage
-	const onWindowResize = () =>
-		setPosition((pos) => clampPosition(pos.x, pos.y));
+	const onWindowResize = () => setPosition((pos) => fitPanel(pos.x, pos.y));
 	/**
 	 * 全局快捷键：S 键切换面板显隐。
 	 * 带 Ctrl / Cmd / Alt 的组合键不拦截（留给浏览器），
@@ -304,6 +311,9 @@ export default function App() {
 	};
 
 	onMount(() => {
+		createEffect(() => {
+			if (currentScreen() === "road") onWindowResize();
+		});
 		// 放到 effect 里是为了跟 controlsVisible 建立依赖：用户按 S 重新显示面板时才首次创建
 		createEffect(() => {
 			if (controlsVisible()) void setupPane();
