@@ -1,0 +1,101 @@
+{
+  "name": "Wulong offline Sentinel-2 true colour",
+  "scheme": "xyz",
+  "projection": "EPSG:3857",
+  "url": "{z}/{x}/{y}.png",
+  "tileSize": 256,
+  "minimumLevel": 8,
+  "maximumLevel": 14,
+  "minLevel": 8,
+  "maxLevel": 14,
+  "bounds": [
+    107.65812644236577,
+    29.385854881139707,
+    107.78187355763424,
+    29.49411596220928
+  ],
+  "origin": [
+    107.72,
+    29.44,
+    0.0
+  ],
+  "sourceResolution": 10,
+  "date": "2025-06-13T03:40:14.113000Z",
+  "sceneCloudCover": 5.466856,
+  "sceneId": "S2A_T48RYT_20250613T033926_L2A",
+  "source": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/48/R/YT/2025/6/S2A_T48RYT_20250613T033926_L2A/TCI.tif",
+  "sourceCrs": "EPSG:32648",
+  "sourceCropBounds": [
+    757708.4144370959,
+    3253674.0280720238,
+    769997.2828699384,
+    3265956.67415908
+  ],
+  "validPixelFraction": 1.0,
+  "tileCount": 65,
+  "bytes": 5445407,
+  "available": [
+    {
+      "level": 8,
+      "startX": 204,
+      "startY": 106,
+      "endX": 204,
+      "endY": 106
+    },
+    {
+      "level": 9,
+      "startX": 409,
+      "startY": 212,
+      "endX": 409,
+      "endY": 212
+    },
+    {
+      "level": 10,
+      "startX": 818,
+      "startY": 424,
+      "endX": 818,
+      "endY": 424
+    },
+    {
+      "level": 11,
+      "startX": 1636,
+      "startY": 848,
+      "endX": 1637,
+      "endY": 848
+    },
+    {
+      "level": 12,
+      "startX": 3272,
+      "startY": 1696,
+      "endX": 3274,
+      "endY": 1697
+    },
+    {
+      "level": 13,
+      "startX": 6545,
+      "startY": 3393,
+      "endX": 6548,
+      "endY": 3395
+    },
+    {
+      "level": 14,
+      "startX": 13091,
+      "startY": 6786,
+      "endX": 13097,
+      "endY": 6791
+    }
+  ],
+  "credit": "Contains modified Copernicus Sentinel data (2025)",
+  "localCloudCheck": "Official SCL cloud/shadow fractions measured over the actual core and buffer; sceneCloudCover describes the whole Sentinel scene.",
+  "authoringTexture": "Preparation cache satellite.png; 1200x1200, north-up, scene-plane bounds ±6000m",
+  "coreClassifiedCloudShadowFraction": 0.0,
+  "bufferClassifiedCloudShadowFraction": 0.0046268755370480535,
+  "classificationSource": "https://e84-earth-search-sentinel-data.s3.us-west-2.amazonaws.com/sentinel-2-c1-l2a/48/R/YT/2025/6/S2A_T48RYT_20250613T033926_L2A/SCL.tif",
+  "excludedClasses": [
+    3,
+    8,
+    9,
+    10,
+    11
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "origin": [
+    107.72,
+    29.44,
+    0.0
+  ],
+  "units": "metres",
+  "gridStep": 30.0,
+  "shape": [
+    401,
+    401
+  ],
+  "xRange": [
+    -6000,
+    6000
+  ],
+  "yRange": [
+    -6000,
+    6000
+  ],
+  "rowOrder": "south-to-north",
+  "heightDatum": "WGS84 ellipsoidal height",
+  "localHeight": "ENU up from origin at ellipsoidal height zero",
+  "sourceHeightDatum": "EGM2008 orthometric height; h=H+N from PROJ EGM2008 grid",
+  "coreBounds": [
+    107.68907142033676,
+    29.412931067253812,
+    107.75092857966325,
+    29.4670616435807
+  ],
+  "bounds": [
+    107.65812644236577,
+    29.385854881139707,
+    107.78187355763424,
+    29.49411596220928
+  ],
+  "minHeight": 131.24310032699873,
+  "maxHeight": 1933.4106789717748,
+  "minLocalHeight": 126.02447949361371,
+  "maxLocalHeight": 1930.4805140651536,
+  "geoidUndulationRange": [
+    -32.76371910281211,
+    -32.06501049386838
+  ],
+  "source": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E107_00_DEM/Copernicus_DSM_COG_10_N29_00_E107_00_DEM.tif",
+  "geoidSource": "https://cdn.proj.org/us_nga_egm08_25.tif",
+  "credit": "Copernicus DEM GLO-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018",
+  "format": "quantized-mesh-1.0",
+  "maxLevel": 14,
+  "tileGridSize": 33,
+  "tileCount": 209,
+  "bytes": 4468629,
+  "compression": "none",
+  "sourceCoverage": [
+    107,
+    29,
+    108,
+    30
+  ],
+  "coverage": "12km scene buffer with all parent tiles and both roots"
+}

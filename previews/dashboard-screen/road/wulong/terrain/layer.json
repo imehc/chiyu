@@ -1,0 +1,145 @@
+{
+  "tilejson": "2.1.0",
+  "name": "Wulong offline GLO-30 terrain",
+  "version": "1.0.0",
+  "format": "quantized-mesh-1.0",
+  "scheme": "tms",
+  "projection": "EPSG:4326",
+  "tiles": [
+    "{z}/{x}/{y}.terrain"
+  ],
+  "bounds": [
+    107.65812644236577,
+    29.385854881139707,
+    107.78187355763424,
+    29.49411596220928
+  ],
+  "minzoom": 0,
+  "maxzoom": 14,
+  "available": [
+    [
+      {
+        "startX": 0,
+        "startY": 0,
+        "endX": 1,
+        "endY": 0
+      }
+    ],
+    [
+      {
+        "startX": 3,
+        "startY": 1,
+        "endX": 3,
+        "endY": 1
+      }
+    ],
+    [
+      {
+        "startX": 6,
+        "startY": 2,
+        "endX": 6,
+        "endY": 2
+      }
+    ],
+    [
+      {
+        "startX": 12,
+        "startY": 5,
+        "endX": 12,
+        "endY": 5
+      }
+    ],
+    [
+      {
+        "startX": 25,
+        "startY": 10,
+        "endX": 25,
+        "endY": 10
+      }
+    ],
+    [
+      {
+        "startX": 51,
+        "startY": 21,
+        "endX": 51,
+        "endY": 21
+      }
+    ],
+    [
+      {
+        "startX": 102,
+        "startY": 42,
+        "endX": 102,
+        "endY": 42
+      }
+    ],
+    [
+      {
+        "startX": 204,
+        "startY": 84,
+        "endX": 204,
+        "endY": 84
+      }
+    ],
+    [
+      {
+        "startX": 409,
+        "startY": 169,
+        "endX": 409,
+        "endY": 169
+      }
+    ],
+    [
+      {
+        "startX": 818,
+        "startY": 339,
+        "endX": 818,
+        "endY": 339
+      }
+    ],
+    [
+      {
+        "startX": 1636,
+        "startY": 679,
+        "endX": 1637,
+        "endY": 679
+      }
+    ],
+    [
+      {
+        "startX": 3272,
+        "startY": 1358,
+        "endX": 3274,
+        "endY": 1359
+      }
+    ],
+    [
+      {
+        "startX": 6545,
+        "startY": 2716,
+        "endX": 6548,
+        "endY": 2719
+      }
+    ],
+    [
+      {
+        "startX": 13091,
+        "startY": 5433,
+        "endX": 13097,
+        "endY": 5438
+      }
+    ],
+    [
+      {
+        "startX": 26183,
+        "startY": 10866,
+        "endX": 26194,
+        "endY": 10876
+      }
+    ]
+  ],
+  "extensions": [
+    "octvertexnormals"
+  ],
+  "attribution": "Copernicus DEM GLO-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018"
+}

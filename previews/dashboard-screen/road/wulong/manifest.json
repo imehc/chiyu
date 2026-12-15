@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "name": "武隆真实道路场景",
+  "origin": [107.72, 29.44, 0],
+  "terrain": { "url": "terrain/" },
+  "imagery": {
+    "url": "imagery/{z}/{x}/{y}.png",
+    "bounds": [107.65812644236577, 29.3858548811397, 107.78187355763424, 29.49411596220928],
+    "minLevel": 8,
+    "maxLevel": 14
+  },
+  "models": { "url": "models/tileset.json" },
+  "surfaceModels": { "url": "models/surface-tileset.json" },
+  "vegetationModels": { "url": "models/vegetation-tileset.json" },
+  "onlineImagery": {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+    "maxLevel": 17
+  },
+  "routes": ["routes/highway.json", "routes/mountain.json"],
+  "credits": [
+    "Copernicus DEM GLO-30 · EGM2008 → WGS84 ellipsoid",
+    "OpenStreetMap 真实道路中心线 · DEM 估算高程"
+  ]
+}
